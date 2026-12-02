@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="100%" height="140">
+  <defs>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Experience -->
+  <g transform="translate(4, 6)">
+    <rect width="284" height="128" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="20" y="0" width="90" height="3.5" rx="2" fill="url(#c1)"/>
+    <text x="22" y="34" fill="#64748b" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">EXPERIENCE</text>
+    <text x="22" y="76" fill="#38bdf8" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">1.5+ Years</text>
+    <text x="22" y="106" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="13">DevOps · Cloud-Native · Full-Stack</text>
+  </g>
+
+  <!-- Card 2: FinOps -->
+  <g transform="translate(306, 6)">
+    <rect width="284" height="128" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="20" y="0" width="90" height="3.5" rx="2" fill="url(#c2)"/>
+    <text x="22" y="34" fill="#64748b" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">CLOUD FINOPS</text>
+    <text x="22" y="76" fill="#34d399" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">~$400/mo</text>
+    <text x="22" y="106" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="13">Saved / Microsoft Fabric Capacity</text>
+  </g>
+
+  <!-- Card 3: Security -->
+  <g transform="translate(608, 6)">
+    <rect width="284" height="128" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="20" y="0" width="90" height="3.5" rx="2" fill="url(#c3)"/>
+    <text x="22" y="34" fill="#64748b" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">SECURITY HARDENING</text>
+    <text x="22" y="76" fill="#c084fc" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">41-Item</text>
+    <text x="22" y="106" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="13">Entra ID · Key Vault · Managed ID</text>
+  </g>
+
+  <!-- Card 4: Kubernetes -->
+  <g transform="translate(910, 6)">
+    <rect width="286" height="128" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="20" y="0" width="90" height="3.5" rx="2" fill="url(#c4)"/>
+    <text x="22" y="34" fill="#64748b" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">KUBERNETES OPS</text>
+    <text x="22" y="76" fill="#fbbf24" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">Air-Gapped</text>
+    <text x="22" y="106" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="13">Multi-Node RKE2 · Helm · ECK</text>
+  </g>
+</svg>

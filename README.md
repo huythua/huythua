@@ -1,52 +1,65 @@
-<!-- Header Banner -->
+<!-- Animated Custom Hero Banner (100% GitHub-hosted, zero broken images) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=Tran%20Huy%20Thua&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Cloud-Native%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=19&animation=fadeIn" width="100%" alt="Tran Huy Thua Banner" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Tran Huy Thua — DevOps & Full-Stack Engineer" />
 </p>
 
-<!-- Typing SVG Animation -->
+<!-- Typing Animation -->
 <p align="center">
   <a href="https://github.com/huythua">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Tran+Huy+Thua+%E2%80%94+DevOps+%26+Full-Stack+Engineer+%F0%9F%91%8B;Xin+ch%C3%A0o!+M%C3%ACnh+l%C3%A0+Tr%E1%BA%A7n+Huy+Th%E1%BB%ABa+%F0%9F%9A%80;Azure+%E2%80%A2+Microsoft+Fabric+%E2%80%A2+Kubernetes+(RKE2)+%E2%80%A2+Docker;Python+(FastAPI%2FDjango)+%E2%80%A2+React+%E2%80%A2+CI%2FCD+%26+FinOps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=DevOps+Engineer+%7C+Microsoft+Azure+%26+Fabric+%7C+Kubernetes+(RKE2);Xin+ch%C3%A0o!+M%C3%ACnh+l%C3%A0+Tr%E1%BA%A7n+Huy+Th%E1%BB%ABa+%E2%80%94+DevOps+%26+Full-Stack+Engineer+%F0%9F%9A%80;CI%2FCD+Automation+%E2%80%A2+Cloud+Security+%E2%80%A2+FinOps+%E2%80%A2+Observability" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Quick Badges -->
+<!-- Quick Action Badges -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=huythua&label=Profile%20Views&color=06b6d4&style=for-the-badge" alt="Profile Views" />
   <a href="mailto:huythua0@gmail.com">
     <img src="https://img.shields.io/badge/Email-huythua0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City%2C%20VN-1e3a8a?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10b981?style=for-the-badge" alt="Status" />
 </p>
 
----
+<!-- Impact Metrics Dashboard -->
+<p align="center">
+  <img src="./assets/impact-cards.svg" width="100%" alt="DevOps Impact Metrics" />
+</p>
 
-## 👨‍💻 About Me | Giới thiệu
+<br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🇬🇧 English</h3>
-      <ul>
-        <li>🚀 <b>DevOps Engineer</b> with <b>1.5+ years of experience</b> in cloud-native infrastructure, CI/CD automation, and cloud platform operations.</li>
-        <li>☁️ Currently at <b>Un-Available</b> — running CI/CD, security hardening, and FinOps cost governance on <b>Microsoft Azure & Fabric</b>.</li>
-        <li>☸️ Previously administered <b>Kubernetes (RKE2)</b>, Helm, Docker, and observability stacks (Prometheus, Grafana, ECK) in <b>air-gapped environments</b>.</li>
-        <li>💻 Strong full-stack foundation in <b>Python (FastAPI, Django)</b>, <b>React / React Native</b>, and <b>Odoo / ERPNext</b>.</li>
-        <li>🎓 B.S. in Software Engineering — <b>Ho Chi Minh City Open University</b> (2021–2025).</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🇻🇳 Tiếng Việt</h3>
-      <ul>
-        <li>🚀 <b>DevOps Engineer</b> với <b>1.5+ năm kinh nghiệm</b> về hạ tầng Cloud-Native, tự động hóa CI/CD và vận hành nền tảng đám mây.</li>
-        <li>☁️ Hiện đang công tác tại <b>Un-Available</b> — xây dựng CI/CD, bảo mật hệ thống và tối ưu chi phí (FinOps) trên <b>Microsoft Azure & Fabric</b>.</li>
-        <li>☸️ Từng vận hành cụm <b>Kubernetes (RKE2)</b>, Helm, Docker và hệ thống giám sát (Prometheus, Grafana, ECK) trong môi trường <b>offline/air-gapped</b>.</li>
-        <li>💻 Nền tảng lập trình Full-Stack vững với <b>Python (FastAPI, Django)</b>, <b>React / React Native</b> và <b>Odoo / ERPNext</b>.</li>
-        <li>🎓 Cử nhân Kỹ thuật Phần mềm — <b>ĐH Mở TP.HCM</b> (2021–2025).</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<!-- Neofetch Terminal Bio -->
+## 🖥️ About Me | Giới thiệu
+
+<p align="center">
+  <img src="./assets/terminal-bio.svg" width="100%" alt="Terminal Profile" />
+</p>
+
+<details>
+  <summary><b>📖 Xem bản tóm tắt đầy đủ (Tiếng Việt / English)</b></summary>
+  <br/>
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <b>🇬🇧 English</b>
+        <ul>
+          <li><b>DevOps Engineer (1.5+ YoE)</b> specializing in cloud-native infrastructure, CI/CD automation, security hardening, and FinOps.</li>
+          <li>Currently at <b>Un-Available</b> running Azure DevOps CI/CD, Entra ID security governance, and Microsoft Fabric cost optimization.</li>
+          <li>Previously administered multi-node <b>Kubernetes (RKE2)</b>, Helm, Docker, and Prometheus/Grafana/ECK stacks in air-gapped environments at <b>TADA Labs</b>.</li>
+          <li>Backed by hands-on Full-Stack engineering in <b>Python (FastAPI, Django)</b>, <b>React / React Native</b>, and <b>Odoo / ERPNext</b>.</li>
+        </ul>
+      </td>
+      <td width="50%" valign="top">
+        <b>🇻🇳 Tiếng Việt</b>
+        <ul>
+          <li><b>DevOps Engineer (1.5+ năm kinh nghiệm)</b> chuyên về hạ tầng Cloud-Native, tự động hóa CI/CD, bảo mật và tối ưu chi phí (FinOps).</li>
+          <li>Hiện làm việc tại <b>Un-Available</b>: xây dựng Azure DevOps CI/CD, bảo mật Entra ID và quản trị chi phí Microsoft Fabric.</li>
+          <li>Từng vận hành cụm <b>Kubernetes (RKE2)</b>, Helm, Docker và hệ thống giám sát Prometheus/Grafana/ECK trong môi trường air-gapped tại <b>TADA Labs</b>.</li>
+          <li>Nền tảng lập trình Full-Stack vững với <b>Python (FastAPI, Django)</b>, <b>React / React Native</b> và <b>Odoo / ERPNext</b>.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</details>
 
 ---
 
@@ -112,38 +125,62 @@
 
 ## 🚀 Featured Projects | Dự án nổi bật
 
-| Project / Dự án | Description / Mô tả | Tech Stack |
-| :--- | :--- | :--- |
-| **[Cloud (DBaaS Platform)](https://github.com/huythua/Cloud)** | ☁️ **Personal Database-as-a-Service MVP**: Automated MySQL provisioning with quotas, risk-validated SQL studio, `mysqldump` backup/restore, real-time QPS monitoring & VNPay callback integration.<br/>*Nền tảng DBaaS tự động cấp phát, giám sát QPS theo thời gian thực và sao lưu/khôi phục MySQL.* | `FastAPI` `SQLAlchemy` `React 18` `Vite` `MySQL` `Docker` `Nginx` |
-| **[BusMap Management](https://github.com/huythua/BusMapDoAnTotNghiep)** | 🚌 **Full-Stack Route Optimization App**: Shortest-path bus routing (Dijkstra + MapBox GL / Leaflet / D3.js), live tracking, Google OAuth2 & cross-platform mobile support.<br/>*Hệ thống tra cứu tuyến xe buýt thông minh tìm đường ngắn nhất kèm ứng dụng di động.* | `Django REST` `ReactJS` `React Native` `MySQL` `MapBox GL` `D3.js` |
-| **[CI/CD Automation](https://github.com/huythua/ci-cd)** | ⚙️ Automated CI/CD pipeline & containerized deployment template.<br/>*Quy trình tự động hóa CI/CD kết hợp đóng gói Docker.* | `Python` `Docker` `JavaScript` `CI/CD` |
-| **[QLChiTieu](https://github.com/huythua/QLChiTieu)** | 💰 Cross-platform personal expense management app (Mobile + Python Backend).<br/>*Ứng dụng quản lý chi tiêu cá nhân đa nền tảng.* | `React Native` `JavaScript` `Python` |
-
----
-
-## 🏆 GitHub Trophies | Thành tích GitHub
-
-<p align="center">
-  <a href="https://github.com/huythua">
-    <img src="https://github-profile-trophy.vercel.app/?username=huythua&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ <a href="https://github.com/huythua/Cloud">Cloud — Personal DBaaS Platform</a></h3>
+      <p><b>Database-as-a-Service MVP</b> for provisioning, managing, querying &amp; monitoring MySQL instances in real time.</p>
+      <p><i>Nền tảng DBaaS tự động cấp phát MySQL, giám sát QPS thời gian thực, SQL Studio, sao lưu/khôi phục <code>mysqldump</code> &amp; tích hợp VNPay.</i></p>
+      <p>
+        <code>FastAPI</code> <code>SQLAlchemy</code> <code>React 18</code> <code>Vite</code> <code>MySQL</code> <code>Docker</code> <code>Nginx</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚌 <a href="https://github.com/huythua/BusMapDoAnTotNghiep">BusMap — Route Optimization App</a></h3>
+      <p><b>Full-Stack Transit Platform</b> with shortest-path Dijkstra routing, interactive MapBox GL / D3.js network &amp; live tracking.</p>
+      <p><i>Hệ thống tra cứu tuyến xe buýt thông minh (Web + Mobile), tìm đường ngắn nhất, đăng nhập Google OAuth2 &amp; theo dõi trực tiếp.</i></p>
+      <p>
+        <code>Django REST</code> <code>ReactJS</code> <code>React Native</code> <code>MySQL</code> <code>MapBox GL</code> <code>D3.js</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/huythua/ci-cd">CI/CD Automation Template</a></h3>
+      <p>Containerized build, test &amp; deployment automation workflows with Docker &amp; Python.</p>
+      <p><i>Quy trình tự động hóa CI/CD kết hợp đóng gói container Docker.</i></p>
+      <p><code>Docker</code> <code>Python</code> <code>JavaScript</code> <code>CI/CD</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💰 <a href="https://github.com/huythua/QLChiTieu">QLChiTieu — Expense Manager</a></h3>
+      <p>Cross-platform personal finance &amp; expense tracking application (Mobile + REST API).</p>
+      <p><i>Ứng dụng quản lý chi tiêu cá nhân đa nền tảng (React Native + Python).</i></p>
+      <p><code>React Native</code> <code>JavaScript</code> <code>Python</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📊 GitHub Analytics | Thống kê hoạt động
 
+<!-- 100% Self-Generated via GitHub Actions (Zero third-party vercel outages!) -->
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=huythua&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huythua&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top Languages" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub Profile Details" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive Time" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per Language" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most Commit Language" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=huythua&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=huythua&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </p>
 
 ---
@@ -160,18 +197,7 @@
 
 ---
 
-## 📫 Connect With Me | Kết nối với mình
-
+<!-- Custom Footer Banner -->
 <p align="center">
-  <a href="mailto:huythua0@gmail.com">
-    <img src="https://img.shields.io/badge/Email-huythua0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/huythua">
-    <img src="https://img.shields.io/badge/GitHub-huythua-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<!-- Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 </p>
